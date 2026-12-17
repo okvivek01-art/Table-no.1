@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#24150f">
+<title>Cafe Menu</title>
+<style>
+:root{--ink:#24150f;--cream:#fff8ed;--orange:#e87932;--muted:#806f62}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink)}
+.hero{padding:52px 20px 42px;text-align:center;color:#fff8ed;background:linear-gradient(135deg,#24150f,#593321)}
+.eyebrow{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#f4b27f}
+h1{font-family:Georgia,serif;font-size:clamp(38px,8vw,64px);margin:12px 0}
+.hero p{margin:0;color:#ead8c8;font-size:15px}
+main{max-width:760px;margin:0 auto;padding:34px 18px 48px}
+.section-title{text-align:center;margin:0 0 22px;font-family:Georgia,serif;font-size:30px}
+.menu{display:grid;gap:14px}
+.item{display:flex;align-items:center;justify-content:space-between;gap:16px;background:#fff;border:1px solid #f0e3d5;border-radius:18px;padding:19px 20px;box-shadow:0 5px 18px #4c2b1410}
+.item h3{margin:0 0 6px;font-size:18px}
+.item p{margin:0;color:var(--muted);font-size:13px}
+.price{font-weight:800;font-size:20px;color:#b94d1d;white-space:nowrap}
+.order{text-align:center;margin-top:30px;padding:25px 18px;background:#f4e8d8;border-radius:20px}
+.order h2{font-family:Georgia,serif;margin:0 0 8px;font-size:25px}
+.order p{color:var(--muted);margin:0 0 18px}
+.btn{display:inline-block;background:#1f9d55;color:white;text-decoration:none;font-weight:700;padding:14px 24px;border-radius:999px}
+.btn:hover{background:#167b41}
+footer{text-align:center;padding:20px;color:var(--muted);font-size:12px}
+@media(min-width:600px){.menu{grid-template-columns:1fr 1fr}.item:last-child{grid-column:1/-1}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="eyebrow">Fresh • Tasty • Made with love</div>
+  <h1>Our Cafe Menu</h1>
+  <p>Har bite mein swaad, har sip mein khushi ☕</p>
+</header>
+<main>
+  <h2 class="section-title">Today's Favourites</h2>
+  <section class="menu" aria-label="Cafe menu">
+    <article class="item"><div><h3>Masala Dosa</h3><p>Crispy dosa with flavourful masala</p></div><div class="price">₹80</div></article>
+    <article class="item"><div><h3>Cold Coffee</h3><p>Chilled, creamy and refreshing</p></div><div class="price">₹120</div></article>
+    <article class="item"><div><h3>Corn Pizza</h3><p>Cheesy pizza topped with sweet corn</p></div><div class="price">₹220</div></article>
+  </section>
+  <section class="order">
+    <h2>Craving something delicious?</h2>
+    <p>WhatsApp par apna order bhejein.</p>
+    <a class="btn" href="https://wa.me/919967037406?text=Hi%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener">Order on WhatsApp</a>
+  </section>
+</main>
+<footer>© Cafe Menu • Thank you for visiting!</footer>
+</body>
+</html>
